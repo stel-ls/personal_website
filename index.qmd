@@ -13,7 +13,7 @@ about:
       text: Email
       url: "mailto:stel.skoh@gmail.com"
     - text: Resume
-      url: "Resume_Stella_Koh_Data_Analyst.pdf"
+      url: "Resume_Stella_Koh_Data_Scientist.pdf"
 
 toc: false
 ---
