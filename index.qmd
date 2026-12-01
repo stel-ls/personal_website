@@ -18,27 +18,20 @@ about:
 toc: false
 ---
 
-Hi! I'm Stella, a rising senior passionate about unleashing the power of data by giving it a voice. I'm currently interested in anything data-related, especially if it intersects with the world of business.
+Hi! I'm Stella, a recent grad who enjoys diving into and raising solutions to different data problems.
 
 ## Education
 
-University of California, Los Angeles  \| 
-B.S. Statistics, B.A. Business Economics
+University of California, Los Angeles \| B.S. Statistics, B.A. Business Economics
 
 ## Experience
+Pacific Life Consumer Markets Division \| Data Scientist \| *June 2026-Present*
 
-Pacific Life Consumer Markets Division \| 
-Data Analyst Intern \| 
-*June 2025-Sept 2025*
 
-Agricultural Marketing Service, USDA \| 
-Data Analyst Intern \| 
-*June 2024-Aug 2024*
+Pacific Life Consumer Markets Division \| Data Analyst Intern \| *June 2025-Sept 2025*
 
-Luskin Public School of Affairs \| 
-Research Assistant \| 
-*Nov 2023 - Present*
+Agricultural Marketing Service, USDA \| Data Analyst Intern \| *June 2024-Aug 2024*
 
-NKOK Inc. \| 
-Office Assistant \| 
-*Jul 2021 - Aug 2021*
+Luskin Public School of Affairs \| Research Assistant \| *Nov 2023 - Present*
+
+NKOK Inc. \| Office Assistant \| *Jul 2021 - Aug 2021*

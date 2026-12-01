@@ -4,7 +4,7 @@
     "href": "projects.html",
     "title": "",
     "section": "",
-    "text": "Title\n\n\nCategory\n\n\n\n\n\n\nSpecialty Crop Block Grant Program (SCBGP) Dashboard\n\n\nInternship\n\n\n\n\n2024 USDA Innovation Hackathon Dashboard\n\n\nInternship\n\n\n\n\nApartment Price Modelling\n\n\nClub\n\n\n\n\nEffect of Racquet Specifications on Tennis Performance\n\n\nClub\n\n\n\n\nDecoding Rotten Tomatoes Scores\n\n\nClub\n\n\n\n\nIdeal Client Profile Analysis\n\n\nCoursework\n\n\n\n\nScheduling Optimization for Jazz Hands for Autism\n\n\nClub\n\n\n\n\n\nNo matching items"
+    "text": "Title\n\n\nCategory\n\n\n\n\n\n\nSpecialty Crop Block Grant Program (SCBGP) Dashboard\n\n\nInternship\n\n\n\n\n2024 USDA Innovation Hackathon Dashboard\n\n\nInternship\n\n\n\n\nApartment Price Modelling\n\n\nClub\n\n\n\n\nEffect of Racquet Specifications on Tennis Performance\n\n\nClub\n\n\n\n\nDecoding Rotten Tomatoes Scores\n\n\nClub\n\n\n\n\nIdeal Client Profile Analysis\n\n\nCoursework\n\n\n\n\nScheduling Optimization for Jazz Hands for Autism\n\n\nClub\n\n\n\n\nRace, Ethnicity and Mortgage Lending inthe FHLBSF Cooperative\n\n\nResearch\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "projects.html#project-1",
@@ -32,7 +32,7 @@
     "href": "index.html",
     "title": "Stella Koh",
     "section": "",
-    "text": "Hi! I’m Stella, a rising senior passionate about unleashing the power of data by giving it a voice. I’m currently interested in anything data-related, especially if it intersects with the world of business."
+    "text": "Hi! I’m Stella, a recent grad who enjoys diving into and raising solutions to different data problems."
   },
   {
     "objectID": "index.html#education",
@@ -46,7 +46,7 @@
     "href": "index.html#experience",
     "title": "Stella Koh",
     "section": "Experience",
-    "text": "Experience\nPacific Life Consumer Markets Division | Data Analyst Intern | June 2025-Sept 2025\nAgricultural Marketing Service, USDA | Data Analyst Intern | June 2024-Aug 2024\nLuskin Public School of Affairs | Research Assistant | Nov 2023 - Present\nNKOK Inc. | Office Assistant | Jul 2021 - Aug 2021"
+    "text": "Experience\nPacific Life Consumer Markets Division | Data Scientist | June 2026-Present\nPacific Life Consumer Markets Division | Data Analyst Intern | June 2025-Sept 2025\nAgricultural Marketing Service, USDA | Data Analyst Intern | June 2024-Aug 2024\nLuskin Public School of Affairs | Research Assistant | Nov 2023 - Present\nNKOK Inc. | Office Assistant | Jul 2021 - Aug 2021"
   },
   {
     "objectID": "projects/02-project.html",
@@ -95,6 +95,13 @@
     "href": "projects/07-project.html",
     "title": "Scheduling Optimization for Jazz Hands for Autism",
     "section": "",
-    "text": "Project Duration: March - June 2025\nCategory: Club\nOrganization: Datares\nOur consulting student team worked to build a scheduling optimization algorithm for Jazz Hands for Autism. We identified constraints and developed a working scheduling model leveraging Google OR-tools.\n\n\n\nBack"
+    "text": "Project Duration: March - June 2025\nCategory: Club\nOrganization: Datares\nOur consulting student team worked to build a scheduling optimization algorithm for Jazz Hands for Autism. We identified constraints and developed a working scheduling model leveraging Google OR-tools.\n\n\n\nBack Next"
+  },
+  {
+    "objectID": "projects/08-project.html",
+    "href": "projects/08-project.html",
+    "title": "Race, Ethnicity and Mortgage Lending inthe FHLBSF Cooperative",
+    "section": "",
+    "text": "Project Duration: June - Sept 2025\nCategory: Research\nProfessor: Dr. Jose Loya\nI worked with Dr. Jose Loya to analyze findings in HMDA Mortgage loan data and published the following brief.\nLink to Publication\n\n\n\nBack"
   }
 ]

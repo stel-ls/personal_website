@@ -1,0 +1,26 @@
+---
+title: Race, Ethnicity and Mortgage Lending inthe FHLBSF Cooperative
+Category: Research
+format:
+  html:
+    css: styles.css
+---
+
+*Project Duration: June - Sept 2025*
+
+*Category: Research*
+
+*Professor: Dr. Jose Loya*
+
+I worked with Dr. Jose Loya to analyze findings in HMDA Mortgage loan data and published the following brief.
+
+
+[Link to Publication](https://lewis.ucla.edu/research/race-ethnicity-and-mortgage-lending-in-the-fhlbsf-cooperative/){.external target="_blank"}
+
+<iframe src="08-project.pdf" width="100%" height="600px">
+
+</iframe>
+
+::: button-container
+<a href="07-project.qmd" class="custom-button">Back</a>
+:::

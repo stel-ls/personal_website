@@ -20,4 +20,5 @@ Our consulting student team worked to build a scheduling optimization algorithm 
 
 ::: button-container
 <a href="06-project.qmd" class="custom-button">Back</a>
+<a href="08-project.qmd" class="custom-button">Next</a>
 :::
